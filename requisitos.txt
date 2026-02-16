@@ -1,0 +1,64 @@
+# ==========================================
+# CALISTO IA - DEPENDENCIAS DEL PROYECTO
+# ==========================================
+
+# Framework Web
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+
+# Base de Datos - VERSIONES COMPATIBLES
+supabase==2.21.1
+
+# Autenticación y Seguridad
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-multipart==0.0.20
+bcrypt==4.2.1
+
+# Variables de Entorno
+python-dotenv==1.0.1
+
+# Validación de Datos - VERSIONES ACTUALIZADAS
+pydantic==2.11.9
+pydantic-settings==2.7.1
+email-validator==2.2.0
+
+# Utilidades
+python-dateutil==2.9.0
+
+# CORS
+# (incluido en fastapi)
+
+# ==========================================
+# DEPENDENCIAS FUTURAS (comentadas por ahora)
+# ==========================================
+
+# IA y Machine Learning
+#google-generativeai
+# openai==1.58.1
+# anthropic==0.43.1
+
+# Análisis de Audio
+# librosa==0.10.2
+# soundfile==0.12.1
+# pydub==0.25.1
+# praat-parselmouth==0.4.3
+
+# Procesamiento de Señales
+# numpy==1.26.4
+# scipy==1.14.1
+
+# Análisis de Emociones
+# transformers==4.47.1
+# torch==2.5.1
+
+# Reportes y Visualización
+# reportlab==4.2.5
+# matplotlib==3.10.0
+# pillow==11.1.0
+# pandas==2.2.3
+
+# Testing
+# pytest==8.3.4
+# pytest-asyncio==0.24.0
+# httpx==0.28.1
